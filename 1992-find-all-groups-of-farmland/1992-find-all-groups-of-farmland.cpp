@@ -25,9 +25,9 @@ public:
                 }
                 dn--;
                 ans.push_back({tp,lt,dn,rt});
-                for(int i=tp;i<=dn;i++){
-                    for(int j=lt;j<=rt;j++){
-                        land[i][j]=0;
+                for(int x=tp;x<=dn;x++){
+                    for(int y=lt;y<=rt;y++){
+                        land[x][y]=0;
                     }
                 }
                }
