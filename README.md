@@ -88,6 +88,7 @@ only leetcode problems
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -186,6 +187,7 @@ only leetcode problems
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
@@ -216,4 +218,12 @@ only leetcode problems
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2256-minimum-average-difference) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
