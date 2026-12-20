@@ -83,6 +83,7 @@ only leetcode problems
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0041-first-missing-positive) |
+| [0200-number-of-islands](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1260-shift-2d-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1260-shift-2d-grid) |
 | [1331-rank-transform-of-an-array](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1331-rank-transform-of-an-array) |
@@ -166,6 +167,7 @@ only leetcode problems
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
 |  |
@@ -189,6 +191,7 @@ only leetcode problems
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -224,9 +227,11 @@ only leetcode problems
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
