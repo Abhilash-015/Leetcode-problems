@@ -29,6 +29,7 @@ only leetcode problems
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0005-longest-palindromic-substring) |
+| [0152-maximum-product-subarray](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
@@ -84,6 +85,7 @@ only leetcode problems
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0041-first-missing-positive) |
+| [0152-maximum-product-subarray](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1260-shift-2d-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1260-shift-2d-grid) |
