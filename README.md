@@ -88,6 +88,7 @@ only leetcode problems
 | [0152-maximum-product-subarray](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0875-koko-eating-bananas](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0875-koko-eating-bananas) |
 | [1260-shift-2d-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1260-shift-2d-grid) |
 | [1331-rank-transform-of-an-array](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1331-rank-transform-of-an-array) |
 | [1386-cinema-seat-allocation](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1386-cinema-seat-allocation) |
@@ -166,6 +167,7 @@ only leetcode problems
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0633-sum-of-square-numbers) |
+| [0875-koko-eating-bananas](https://github.com/Abhilash-015/Leetcode-problems/tree/master/0875-koko-eating-bananas) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Abhilash-015/Leetcode-problems/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Union-Find
