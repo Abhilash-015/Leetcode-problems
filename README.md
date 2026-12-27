@@ -24,6 +24,7 @@ only leetcode problems
 | [1844-replace-all-digits-with-characters](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/Abhilash-015/Leetcode-problems/tree/master/2409-count-days-spent-together) |
+| [3894-traffic-signal-color](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -158,6 +159,7 @@ only leetcode problems
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -179,6 +181,7 @@ only leetcode problems
 | [1260-shift-2d-grid](https://github.com/Abhilash-015/Leetcode-problems/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Abhilash-015/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
